@@ -16,14 +16,13 @@ int main(){
     };
 
     struct tqueue{
-        element.value front;
-        element.value back;
+        element front;
+        element back;
     };
 
     int n;
     cin >>n;
     tqueue newtqueue;
-    newtqueue.front = (0,0)
     for(int i = 0; i<n;i++){
         string input;
 
