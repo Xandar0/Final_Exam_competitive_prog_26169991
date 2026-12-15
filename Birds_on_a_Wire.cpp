@@ -10,7 +10,8 @@ int main(){
     long long l,d,n;
     cin >> l >> d >> n;
 
-    vector<int> bird(l,0)
+    vector<int> bird(l,0);
+    for(int i = 6; i)
 
     return 0;
 }
