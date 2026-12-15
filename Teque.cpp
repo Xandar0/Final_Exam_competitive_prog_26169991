@@ -36,6 +36,7 @@ int main(){
             while(current->next != nullptr){
                 current = current->next;
             }
+            current->next = newelem;
         }else if(input == "push_middle"){
 
         }else if(input == "get"){
