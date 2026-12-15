@@ -25,7 +25,8 @@ int main(){
     tqueue newtqueue;
     for(int i = 0; i<n;i++){
         string input;
-
+        int val
+        cin >> 
         element x;
         x.value = val_input;
         if(input == "push_front"){
