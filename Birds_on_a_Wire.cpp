@@ -16,7 +16,10 @@ int main(){
         cin >> pos;
         bird[pos] = 1;
     }
-    
 
+    int bird_add = 0;
+
+
+    cout << bird_add << endl;
     return 0;
 }
