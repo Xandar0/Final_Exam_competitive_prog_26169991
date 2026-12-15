@@ -17,6 +17,7 @@ int main(){
     size = *max_element(number_test.begin(), number_test.end());
 
     vector<int> dp(size+1,0);
+    dp[1] = 1;
     for(int i = 2; i;i++)
 
 
