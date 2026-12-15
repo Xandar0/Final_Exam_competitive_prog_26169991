@@ -18,9 +18,8 @@ int main(){
             wire[j] = 1;
         }
     }
-
     int bird_add = 0;
-    for(int i = 6; i < l; i++){
+    for(int i = 5; i < l; i++){
         if(wire[i] == 0){
             bird_add++;
             i+=d;
