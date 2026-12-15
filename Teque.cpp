@@ -18,11 +18,12 @@ int main(){
     struct tqueue{
         int front;
         int back;
-        int middle = front+back/2 +1;
+        int indx_middle = front+back/2 +1;
     };
 
     int n;
     cin >>n;
+    tqueue newtqueue;
     for(int i = 0; i<n;i++){
         string input;
 
