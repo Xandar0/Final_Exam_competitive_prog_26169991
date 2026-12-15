@@ -27,14 +27,11 @@ int main(){
         string input;
         int val;
         cin >> input >> val;
-        element x;
-        x.value = val;
         if(input == "push_front"){
             
-            if(newtqueue.front == nullptr){
-                newtqueue.front = 
-            }
-        }
+        }else if(input == "push_back"){
+
+        }else if(input == "push ")
 
 
     }
