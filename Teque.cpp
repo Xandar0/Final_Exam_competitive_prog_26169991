@@ -22,7 +22,7 @@ int main(){
         int val;
         cin >> input >> val;
         if(input == "push_front"){
-            element newelem = malloc(val*sizeof(int));
+            element* newelem = malloc(val*sizeof(int));
         }else if(input == "push_back"){
 
         }else if(input == "push_middle"){
