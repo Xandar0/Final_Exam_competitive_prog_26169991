@@ -10,15 +10,15 @@ int main(){
     long long l,d,n;
     cin >> l >> d >> n;
 
-    vector<int> bird(l,0);
+    vector<int> wire(l,0);
     for(int i = 0; i < n;i++){
         int pos;
         cin >> pos;
-        bird[pos] = 1;
+        for(int j =)
     }
 
     int bird_add = 0;
-
+    for()
 
     cout << bird_add << endl;
     return 0;
