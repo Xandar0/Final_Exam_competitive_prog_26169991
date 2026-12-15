@@ -15,9 +15,9 @@ int main(){
         pair<int,int> car;
         cin >> car.first;
         car.second = i+1;
+
     }
     
-
 
 
     return 0;
