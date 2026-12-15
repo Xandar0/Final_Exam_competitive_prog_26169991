@@ -10,5 +10,7 @@ int main(){
     long long l,d,n;
     cin >> l >> d >> n;
 
+    vector<int> bird(l,0)
+
     return 0;
 }
