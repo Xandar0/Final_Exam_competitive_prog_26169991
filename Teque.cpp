@@ -56,7 +56,7 @@ int main(){
             nb_element++;
         }else if(input == "get"){
             element * current = tqueue;
-            int i = 0
+            int i = 0;
             while(i < val){
                 current = current->next;
                 i++;
