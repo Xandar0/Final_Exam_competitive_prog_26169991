@@ -3,8 +3,6 @@
 using namespace std;
 
 
-
-
 int main(){
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
@@ -12,15 +10,11 @@ int main(){
 
     struct element{
         int value;
-        element* next = nullptr;
+        element* next;
     };
 
-    struct tqueue{
-        element* front;
-        element* back;
-
-    };
-
+    element* tqueue = nullptr;
+    
     int n;
     cin >>n;
     tqueue newtqueue;
