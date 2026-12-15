@@ -27,6 +27,7 @@ int main(){
         string input;
 
         element x;
+        x.value = val_input;
         if(input == "push_front"){
             
             if(newtqueue.front == nullptr){
