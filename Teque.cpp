@@ -23,6 +23,7 @@ int main(){
     int n;
     cin >>n;
     tqueue newtqueue;
+    newtqueue.front = (0,0)
     for(int i = 0; i<n;i++){
         string input;
 
