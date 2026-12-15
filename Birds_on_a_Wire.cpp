@@ -13,7 +13,7 @@ int main(){
     if(n==0){
         min=6;
     }
-    vector<int> wire(l+1,0);
+    vector<long long> wire(l+1,0);
     for(int i = 0; i < n;i++){
         int pos;
         cin >> pos;
