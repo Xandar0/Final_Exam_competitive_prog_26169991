@@ -42,16 +42,15 @@ int main(){
             }
             nb_element++;
         }else if(input == "push_middle"){
+            element* newelem = new(element);
+            newelem->value = val;
+            newelem->next = nullptr;
             if(tqueue == nullptr){
                 tqueue = newelem;
-                
             }else{
                 int pos_middle = (nb_element+1)/2;
                 element* current = tqueue;
                 element * before = nullptr;
-                element* newelem = new(element);
-                newelem->value = val;
-                newelem->next = nullptr;
                 for(int i = 0; i < pos_middle-1;i++){
                     current = current->next;
                 }
