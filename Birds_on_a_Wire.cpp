@@ -15,7 +15,7 @@ int main(){
         return 0;
     }
 
-    vector<long long> wire(l);
+    vector<long long> bird(n);
     for(long long i = 0; i < n;i++){
         long long pos;
         cin >> pos;
