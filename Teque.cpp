@@ -25,6 +25,7 @@ int main(){
             element* newelem = new(element);
             newelem->value = val;
             newelem->next = tqueue;
+            tqueue = neweleme;
             nb_element++;
         }else if(input == "push_back"){
             element* newelem = new(element);
