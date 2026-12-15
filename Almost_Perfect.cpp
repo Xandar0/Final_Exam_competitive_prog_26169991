@@ -19,6 +19,7 @@ int main(){
                 while(i*j<n){
                     j++;
                     sum+=i*j;
+                    cout << sum << endl;
                 }
             }         
         }
