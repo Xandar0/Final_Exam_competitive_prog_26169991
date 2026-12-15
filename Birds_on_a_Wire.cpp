@@ -9,7 +9,9 @@ int main(){
     cin.tie(nullptr);    
     long long l,d,n;
     cin >> l >> d >> n;
-
+    if(n==0){
+        min=7;
+    }
     vector<int> wire(l+1,0);
     for(int i = 0; i < n;i++){
         int pos;
