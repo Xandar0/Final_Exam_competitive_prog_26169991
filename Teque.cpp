@@ -7,12 +7,11 @@ int main(){
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
-
     struct element{
         int value;
         struct element* next;
     };
-
+    
     element* tqueue = nullptr;
     int n;
     cin >>n;
