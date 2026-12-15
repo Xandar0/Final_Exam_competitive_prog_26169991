@@ -24,6 +24,7 @@ int main(){
     int n;
     cin >>n;
     tqueue newtqueue;
+    int nb_element = 0;
     for(int i = 0; i<n;i++){
         string input;
         int val;
