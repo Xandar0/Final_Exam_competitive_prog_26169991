@@ -12,12 +12,13 @@ int main(){
     int n;
     while(cin >> n){
         number_test.push_back(n);
-    }
-    
+    } 
     int size;
     size = *max_element(number_test.begin(), number_test.end());
 
-    cout << size << endl;
+    vector<int> dp(size);
+    dp[0] = 0;
+    dp[1] = 0;
 
 
 
