@@ -16,18 +16,18 @@ int main(){
     };
 
     struct tqueue{
-        element front;
-        element back;
+        *element front;
+        *element back;
     };
 
     int n;
     cin >>n;
-    tqueue newtqueue;
+    tqueue newtqueue(nullptr,nullptr);
     for(int i = 0; i<n;i++){
         string input;
 
         if(input == "push_front"){
-            element.
+            
         }
 
 
