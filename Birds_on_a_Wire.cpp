@@ -9,7 +9,7 @@ int main(){
     cin.tie(nullptr);    
     long long l,d,n;
     cin >> l >> d >> n;
-    int min;
+    long long min = 1000000000000;
     if(n==0){
         min=7;
     }
