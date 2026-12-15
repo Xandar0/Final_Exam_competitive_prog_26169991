@@ -25,7 +25,7 @@ int main(){
         if(wire[act_pos] == 0){
             cout << act_pos << endl;
             bird_add++;
-            i+=d;
+            act_pos+=d;
         }
     }
 
