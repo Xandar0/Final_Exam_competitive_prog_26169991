@@ -17,8 +17,8 @@ int main(){
     };
 
     struct tqueue{
-        element* front = nullptr;
-        element* back = nullptr;
+        element front;
+        element back;
     };
 
     int n;
