@@ -22,7 +22,9 @@ int main(){
         int val;
         cin >> input >> val;
         if(input == "push_front"){
-            element* newelem = malloc(val*sizeof(int));
+            element* newelem = new(element);
+            newelem->value = val;
+            newelem->next = tqueue;
         }else if(input == "push_back"){
 
         }else if(input == "push_middle"){
