@@ -18,10 +18,12 @@ int main(){
             wire[j] = 1;
         }
     }
+
     int bird_add = 0;
-    for(int i = 6; i <= l; i++){
-        if(wire[i] == 0){
-            cout << i << endl;
+    int act_pos = 6;
+    while(act_pos < l){
+        if(wire[act_pos] == 0){
+            cout << act_pos << endl;
             bird_add++;
             i+=d;
         }
