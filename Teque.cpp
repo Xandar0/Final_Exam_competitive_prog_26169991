@@ -10,7 +10,7 @@ int main(){
 
     struct element{
         int value;
-        element* next;
+        struct element* next;
     };
 
     element* tqueue = nullptr;
