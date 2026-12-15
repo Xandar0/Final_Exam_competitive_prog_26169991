@@ -12,12 +12,13 @@ int main(){
 
     struct element{
         int value;
-        
+        element* next = nullptr;
     };
 
     struct tqueue{
         element* front;
         element* back;
+
     };
 
     int n;
