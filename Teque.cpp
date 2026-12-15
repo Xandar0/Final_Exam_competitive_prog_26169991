@@ -40,7 +40,7 @@ int main(){
             current->next = newelem;
             nb_element++;
         }else if(input == "push_middle"){
-
+            int pos_middle = nb_element/2 + 1;
         }else if(input == "get"){
             
         }
