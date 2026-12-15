@@ -32,9 +32,11 @@ int main(){
             
         }else if(input == "push_back"){
 
-        }else if(input == "push_middle")
+        }else if(input == "push_middle"){
 
-
+        }else if(input == "get"){
+            
+        }
     }
 
     return 0;
