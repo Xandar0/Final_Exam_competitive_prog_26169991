@@ -11,7 +11,11 @@ int main(){
     cin >> l >> d >> n;
 
     vector<int> bird(l,0);
-    for(int i = 6; i)
+    for(int i = 0; i < n;i++){
+        int pos;
+        cin >> pos;
+        bird[pos] = 1;
+    }
 
     return 0;
 }
