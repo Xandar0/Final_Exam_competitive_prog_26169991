@@ -50,6 +50,7 @@ int main(){
             for(int i = 0; i < pos_middle;i++){
                 current = current->next;
             }
+            current = current->next;
             before = current->next;
             current->next = newelem;
             newelem->next = before;
