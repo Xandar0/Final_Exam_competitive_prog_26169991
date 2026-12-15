@@ -16,8 +16,8 @@ int main(){
     };
 
     struct tqueue{
-        int front;
-        int back;
+        element front;
+        element back;
     };
 
     int n;
@@ -25,6 +25,10 @@ int main(){
     tqueue newtqueue;
     for(int i = 0; i<n;i++){
         string input;
+
+        if(input == "push_back"){
+            elemet
+        }
 
 
     }
