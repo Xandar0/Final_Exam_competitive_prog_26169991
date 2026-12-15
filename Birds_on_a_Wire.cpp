@@ -41,7 +41,7 @@ int main(){
 
     long long right = birds[n-1]+d;
     if(l-6 >= right){
-                bird_add += ((l - 6) - right) / d + 1;
+        bird_add += ((l - 6) - right) / d + 1;
     }
     cout << bird_add << endl;
     return 0;
