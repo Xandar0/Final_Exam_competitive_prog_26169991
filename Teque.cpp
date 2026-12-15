@@ -25,10 +25,10 @@ int main(){
     tqueue newtqueue;
     for(int i = 0; i<n;i++){
         string input;
-        int val
-        cin >> 
+        int val;
+        cin >> input >> val;
         element x;
-        x.value = val_input;
+        x.value = val;
         if(input == "push_front"){
             
             if(newtqueue.front == nullptr){
