@@ -9,10 +9,12 @@ int main(){
 
     long long l,d,n;
     cin >> l >> d >> n;
-    //long long min = 1000000;
-    // if(n==0){
-    //     min=6;
-    // }
+
+    if(n==0){
+        cout << () << endl;
+        return 0;
+    }
+
     vector<long long> wire(l+1,0);
     for(long long i = 0; i < n;i++){
         long long pos;
@@ -20,14 +22,9 @@ int main(){
         for(long long j = pos-d+1; j < pos+d; j++){
             wire[j] = 1;
         }
-        //if(pos < min){
-        //    min = pos;
-        //} 
     }
 
-    //long long max_bird_add = 0;
 
-    //for(long long i = 6; i<= min; i++){
         long long act_pos = 6;
         long long bird_add = 0;
         while(act_pos <= l-6){
@@ -38,10 +35,6 @@ int main(){
                 act_pos++;
             }
         }
-        //if(bird_add > max_bird_add){
-        //    max_bird_add= bird_add;
-        //}
-    //}
 
     cout << bird_add << endl;
     return 0;
