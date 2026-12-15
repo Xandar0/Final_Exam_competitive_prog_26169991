@@ -9,6 +9,17 @@ int main(){
 
     int n;
     cin >>n;
-    vector<vector<int>> dp(n+1, vector<int>(n+1,1))
+
+    vector<pair<int,int>> train;
+    for(int i = 0; i<n;i++){
+        int j;
+        cin >> j;
+
+
+    }
+    
+
+
+
     return 0;
 }
