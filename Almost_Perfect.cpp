@@ -15,7 +15,7 @@ int main(){
 
         for(int i=2; i<n/2;i++){
             if(){
-                sum+=i
+                sum+=i*j
             }
             
         }
