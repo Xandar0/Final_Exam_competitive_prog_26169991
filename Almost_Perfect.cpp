@@ -18,7 +18,7 @@ int main(){
 
     vector<int> dp(size+1,0);
     dp[1] = 1;
-    for(int i = 2; i;i++)
+    for(int i = 2; i < size/2;i++)
 
 
 
