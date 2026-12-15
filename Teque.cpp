@@ -14,17 +14,15 @@ int main(){
     };
 
     element* tqueue = nullptr;
-    
     int n;
     cin >>n;
-    tqueue newtqueue;
     int nb_element = 0;
     for(int i = 0; i<n;i++){
         string input;
         int val;
         cin >> input >> val;
         if(input == "push_front"){
-            
+            element* new = malloc(val*sizeof(int));
         }else if(input == "push_back"){
 
         }else if(input == "push_middle"){
