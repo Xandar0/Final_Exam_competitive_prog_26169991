@@ -19,7 +19,7 @@ int main(){
         }
     }
     int bird_add = 0;
-    for(int i = 5; i <= l; i++){
+    for(int i = 6; i <= l; i++){
         if(wire[i] == 0){
             cout << i << endl;
             bird_add++;
