@@ -9,6 +9,7 @@ int main(){
     cin.tie(nullptr);    
     long long l,d,n;
     cin >> l >> d >> n;
+    int min;
     if(n==0){
         min=7;
     }
