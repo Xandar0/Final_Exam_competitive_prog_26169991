@@ -11,7 +11,7 @@ int main(){
         int value;
         struct element* next;
     };
-    
+
     element* tqueue = nullptr;
     int n;
     cin >>n;
@@ -32,6 +32,7 @@ int main(){
             newelem->next = nullptr;
             if(tqueue == nullptr){
                 tqueue = newelem;
+                break;
             }
             element* current = tqueue;
             while(current->next != nullptr){
@@ -40,6 +41,7 @@ int main(){
             current->next = newelem;
             nb_element++;
         }else if(input == "push_middle"){
+
             int pos_middle = (nb_element+1)/2;
             element* current = tqueue;
             element * before = nullptr;
