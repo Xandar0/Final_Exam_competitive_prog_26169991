@@ -11,7 +11,7 @@ int main(){
     struct element{
         int value;
         struct element* next;
-    };
+    }element;
 
     element* tqueue = nullptr;
     int n;
