@@ -10,7 +10,7 @@ int main(){
     long long l,d,n;
     cin >> l >> d >> n;
 
-    vector<int> wire(l,0);
+    vector<int> wire(l+1,0);
     for(int i = 0; i < n;i++){
         int pos;
         cin >> pos;
@@ -19,7 +19,7 @@ int main(){
         }
     }
     int bird_add = 0;
-    for(int i = 5; i < l; i++){
+    for(int i = 5; i <= l; i++){
         if(wire[i] == 0){
             bird_add++;
             i+=d;
