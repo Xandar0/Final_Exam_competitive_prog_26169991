@@ -15,10 +15,10 @@ int main(){
         min=6;
     }
     vector<long long> wire(l+1,0);
-    for(int i = 0; i < n;i++){
-        int pos;
+    for(long long i = 0; i < n;i++){
+        long long pos;
         cin >> pos;
-        for(int j = pos-d+1; j < pos+d; j++){
+        for(long long j = pos-d+1; j < pos+d; j++){
             wire[j] = 1;
         }
         if(pos < min){
