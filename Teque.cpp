@@ -46,6 +46,7 @@ int main(){
             for(int i = 0; i < pos_middle;i++){
                 current = current->next;
             }
+            before = current->next;
         }else if(input == "get"){
             
             
