@@ -15,7 +15,7 @@ int main(){
         return 0;
     }
 
-    vector<long long> wire(l+1,0);
+    vector<long long> wire(l);
     for(long long i = 0; i < n;i++){
         long long pos;
         cin >> pos;
