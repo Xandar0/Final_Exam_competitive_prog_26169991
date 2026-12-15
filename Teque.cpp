@@ -32,7 +32,7 @@ int main(){
             
         }else if(input == "push_back"){
 
-        }else if(input == "push ")
+        }else if(input == "push_middle")
 
 
     }
