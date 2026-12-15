@@ -38,6 +38,9 @@ int main(){
                 act_pos+=d;
             }
         }
+        if(bird_add > max_bird_add){
+            max_bird_add= bird_add;
+        }
     }
 
     cout << max_bird_add << endl;
