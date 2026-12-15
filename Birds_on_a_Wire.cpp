@@ -35,7 +35,7 @@ int main(){
                 bird_add++;
                 act_pos+=d;
             }else{
-                act_pos+=d;
+                act_pos++;
             }
         }
         if(bird_add > max_bird_add){
