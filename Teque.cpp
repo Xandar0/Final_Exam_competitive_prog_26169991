@@ -32,13 +32,14 @@ int main(){
             newelem->next = nullptr;
             if(tqueue == nullptr){
                 tqueue = newelem;
-                break;
+                
+            }else{
+                element* current = tqueue;
+                while(current->next != nullptr){
+                    current = current->next;
+                }
+                current->next = newelem;
             }
-            element* current = tqueue;
-            while(current->next != nullptr){
-                current = current->next;
-            }
-            current->next = newelem;
             nb_element++;
         }else if(input == "push_middle"){
 
