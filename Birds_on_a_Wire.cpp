@@ -25,11 +25,11 @@ int main(){
         }
     }
 
-    int max_bird_add = 0;
+    long long max_bird_add = 0;
 
-    for(int i = 6; i<= min; i++){
-        int act_pos = i;
-        int bird_add = 0;
+    for(long long i = 6; i<= min; i++){
+        long long act_pos = i;
+        long long bird_add = 0;
         while(act_pos <= l-6){
             if(wire[act_pos] == 0){
                 bird_add++;
