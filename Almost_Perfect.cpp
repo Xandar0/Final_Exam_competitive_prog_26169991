@@ -13,7 +13,7 @@ int main(){
     while(cin >> n){
         int sum = 1;
 
-        for(int i=2; i<n/2;i++){
+        for(int i=2; i<=n/2;i++){
             if(n%i == 0){ 
                 int j = 1;
                 while(i*j<n){
