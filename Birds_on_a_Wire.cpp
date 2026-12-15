@@ -11,7 +11,7 @@ int main(){
     cin >> l >> d >> n;
 
     if(n==0){
-        cout << () << endl;
+        cout << (l-12)/d +1 << endl;
         return 0;
     }
 
