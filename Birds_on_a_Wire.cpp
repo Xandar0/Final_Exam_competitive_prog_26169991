@@ -20,6 +20,8 @@ int main(){
     }
 
     int max_bird_add = 0;
+
+    for(int i)
     int bird_add = 0;
     int act_pos = 6;
     while(act_pos <= l-6){
@@ -31,6 +33,6 @@ int main(){
         }
     }
 
-    cout << bird_add << endl;
+    cout << maw_bird_add << endl;
     return 0;
 }
