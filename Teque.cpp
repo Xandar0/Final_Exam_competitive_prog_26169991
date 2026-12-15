@@ -40,7 +40,7 @@ int main(){
             current->next = newelem;
             nb_element++;
         }else if(input == "push_middle"){
-            int pos_middle = nb_element/2 + 1;
+            int pos_middle = nb_element+1/2;
             element* current = tqueue;
             element * before = nullptr;
             for(int i = 0; i < pos_middle;i++){
