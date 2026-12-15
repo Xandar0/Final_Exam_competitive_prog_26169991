@@ -42,13 +42,13 @@ int main(){
             nb_element++;
         }else if(input == "push_middle"){
             int pos_middle = nb_element+1/2;
+            cout << pos_middle << endl;
             element* current = tqueue;
             element * before = nullptr;
             element* newelem = new(element);
             newelem->value = val;
             newelem->next = nullptr;
-            for(int i = 0; i < pos_middle;i++){
-                cout << i << endl;
+            for(int i = 0; i < pos_middle-1;i++){
                 current = current->next;
             }
 
