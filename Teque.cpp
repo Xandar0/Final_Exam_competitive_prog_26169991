@@ -25,7 +25,7 @@ int main(){
             element* newelem = new(element);
             newelem->value = val;
             newelem->next = tqueue;
-            tqueue = neweleme;
+            tqueue = newelem;
             nb_element++;
         }else if(input == "push_back"){
             element* newelem = new(element);
@@ -53,6 +53,7 @@ int main(){
             before = current->next;
             current->next = newelem;
             newelem->next = before;
+            nb_element++;
         }else if(input == "get"){
             
             
