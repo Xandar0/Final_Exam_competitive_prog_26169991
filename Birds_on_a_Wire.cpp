@@ -21,9 +21,8 @@ int main(){
 
     int bird_add = 0;
     int act_pos = 6;
-    while(act_pos < l-6){
+    while(act_pos <= l-6){
         if(wire[act_pos] == 0){
-            cout << act_pos << endl;
             bird_add++;
             act_pos+=d;
         }else{
