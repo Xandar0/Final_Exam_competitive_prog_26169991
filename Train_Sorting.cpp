@@ -9,6 +9,6 @@ int main(){
 
     int n;
     cin >>n;
-    vector<int> dp()
+    vector<vector<int>> dp()
     return 0;
 }
