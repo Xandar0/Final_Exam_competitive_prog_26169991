@@ -9,10 +9,14 @@ int main(){
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
+
+    struct element{
+        int indx;
+        int value;
+    }
     struct tqueue{
         int front;
         int back;
-        int middle;
     };
 
     int n;
