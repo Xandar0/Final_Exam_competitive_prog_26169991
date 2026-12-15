@@ -26,8 +26,8 @@ int main(){
     for(int i = 0; i<n;i++){
         string input;
 
-        if(input == "push_back"){
-            elemet
+        if(input == "push_front"){
+            element.
         }
 
 
