@@ -20,8 +20,8 @@ int main(){
         for(int j = pos-d; j < pos+d; j++){
             wire[j] = 1;
         }
-        if(pos-d < min){
-            min = pos-d;
+        if(pos < min){
+            min = pos;
         }
     }
 
