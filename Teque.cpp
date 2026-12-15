@@ -29,6 +29,9 @@ int main(){
             element* newelem = new(element);
             newelem->value = val;
             newelem->next = nullptr;
+            if(tqueue == nullptr){
+                tqueue = newelem;
+            }
         }else if(input == "push_middle"){
 
         }else if(input == "get"){
