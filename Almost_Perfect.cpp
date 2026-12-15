@@ -13,7 +13,12 @@ int main(){
     while(cin >> n){
         int sum = 1;
 
-        for(int i=2)
+        for(int i=2; i<n/2;i++){
+            if(){
+                sum+=i
+            }
+            
+        }
         if(sum == n){
             cout << n << " perfect";
         }else if((sum <= n+2) && (sum>= n-2))  
