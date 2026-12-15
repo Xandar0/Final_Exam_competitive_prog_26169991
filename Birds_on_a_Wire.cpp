@@ -23,6 +23,7 @@ int main(){
     int act_pos = d;
     while(act_pos < l-d){
         if(wire[act_pos] == 0){
+            cout << act_pos << endl;
             bird_add++;
             act_pos+=d;
         }
