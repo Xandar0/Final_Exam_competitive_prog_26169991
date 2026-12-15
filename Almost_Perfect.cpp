@@ -13,8 +13,9 @@ int main(){
     while(cin >> n){
         number_test.push_back(n);
     }
-
-    number_test
+    
+    int size;
+    max_element(number_test.begin(), number_test.end());
 
 
 
