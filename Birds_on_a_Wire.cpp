@@ -1,6 +1,5 @@
 #include <iostream>
 #include <vector>
-#include <algorithm>
 using namespace std;
 
 
@@ -26,7 +25,7 @@ int main(){
         //} 
     }
 
-    long long max_bird_add = 0;
+    //long long max_bird_add = 0;
 
     //for(long long i = 6; i<= min; i++){
         long long act_pos = 6;
@@ -44,6 +43,6 @@ int main(){
         //}
     //}
 
-    cout << max_bird_add << endl;
+    cout << bird_add << endl;
     return 0;
 }
