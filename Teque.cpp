@@ -47,7 +47,7 @@ int main(){
             element* newelem = new(element);
             newelem->value = val;
             newelem->next = nullptr;
-            for(int i = 0; i < pos_middle;i++){
+            for(int i = 0; i < pos_middle-1;i++){
                 current = current->next;
             }
             before = current->next;
