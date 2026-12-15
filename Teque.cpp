@@ -50,7 +50,8 @@ int main(){
                 current = current->next;
             }
             before = current->next;
-            current->next
+            current->next = newelem;
+            newelem->next = before;
         }else if(input == "get"){
             
             
