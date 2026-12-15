@@ -15,7 +15,9 @@ int main(){
     }
     
     int size;
-    max_element(number_test.begin(), number_test.end());
+    size = *max_element(number_test.begin(), number_test.end());
+
+    cout << size << endl;
 
 
 
