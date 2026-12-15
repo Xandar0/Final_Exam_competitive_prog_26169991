@@ -32,6 +32,10 @@ int main(){
             if(tqueue == nullptr){
                 tqueue = newelem;
             }
+            element* current = tqueue;
+            while(current->next != nullptr){
+                current = current->next;
+            }
         }else if(input == "push_middle"){
 
         }else if(input == "get"){
