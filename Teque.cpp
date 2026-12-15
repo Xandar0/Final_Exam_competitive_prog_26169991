@@ -43,14 +43,13 @@ int main(){
         }else if(input == "push_middle"){
             int pos_middle = nb_element+1/2;
             element* current = tqueue;
-            element * aftermiddle = nullptr;
+            element * before = nullptr;
             element* newelem = new(element);
             newelem->value = val;
             newelem->next = nullptr;
             for(int i = 0; i < pos_middle-1;i++){
                 current = current->next;
             }
-            aftermiddle->next = newelem;
             newelem->next = current->next;
             nb_element++;
         }else if(input == "get"){
