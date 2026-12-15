@@ -26,8 +26,12 @@ int main(){
     for(int i = 0; i<n;i++){
         string input;
 
+        element x;
         if(input == "push_front"){
             
+            if(newtqueue.front == nullptr){
+                newtqueue.front = 
+            }
         }
 
 
