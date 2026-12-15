@@ -55,8 +55,8 @@ int main(){
             newelem->next = before;
             nb_element++;
         }else if(input == "get"){
-            
-            
+            element * current = tqueue
+            cout << current->value << endl;
         }
     }
 
