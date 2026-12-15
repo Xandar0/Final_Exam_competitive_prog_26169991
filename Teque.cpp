@@ -50,8 +50,9 @@ int main(){
             for(int i = 0; i < pos_middle;i++){
                 current = current->next;
             }
-
-            newelem->next = current->next;
+            before->next = current->next;
+            current->next = newelem;
+            newelem->next = before;
             nb_element++;
         }else if(input == "get"){
             element * current = tqueue;
