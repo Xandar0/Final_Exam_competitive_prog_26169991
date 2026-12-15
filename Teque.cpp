@@ -55,7 +55,12 @@ int main(){
             newelem->next = before;
             nb_element++;
         }else if(input == "get"){
-            element * current = tqueue
+            element * current = tqueue;
+            int i = 0
+            while(i < val){
+                current = current->next;
+                i++;
+            }
             cout << current->value << endl;
         }
     }
