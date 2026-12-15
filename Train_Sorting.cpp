@@ -12,11 +12,9 @@ int main(){
 
     vector<pair<int,int>> train;
     for(int i = 0; i<n;i++){
-        int j;
-        cin >> j;
         pair<int,int> car;
-
-
+        cin >> car.first;
+        car.second = i+1;
     }
     
 
