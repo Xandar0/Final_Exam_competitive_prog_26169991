@@ -41,7 +41,7 @@ int main(){
             current->next = newelem;
             nb_element++;
         }else if(input == "push_middle"){
-            int pos_middle = nb_element+1/2;
+            int pos_middle = (nb_element+1)/2;
             cout << pos_middle << endl;
             element* current = tqueue;
             element * before = nullptr;
