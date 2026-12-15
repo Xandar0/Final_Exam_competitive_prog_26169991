@@ -47,9 +47,11 @@ int main(){
             element* newelem = new(element);
             newelem->value = val;
             newelem->next = nullptr;
-            for(int i = 0; i < pos_middle-1;i++){
+            for(int i = 0; i < pos_middle;i++){
+                cout << i << endl;
                 current = current->next;
             }
+
             newelem->next = current->next;
             nb_element++;
         }else if(input == "get"){
