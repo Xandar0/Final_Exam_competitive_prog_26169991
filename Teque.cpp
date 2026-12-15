@@ -12,6 +12,7 @@ int main(){
     struct tqueue{
         int front;
         int back;
+        int middle;
     };
 
     int n;
