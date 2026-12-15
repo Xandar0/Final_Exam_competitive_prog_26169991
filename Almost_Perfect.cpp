@@ -1,5 +1,6 @@
 #include <iostream>
 #include <vector>
+#include <algorithm>
 using namespace std;
 
 
@@ -13,6 +14,7 @@ int main(){
         number_test.push_back(n);
     }
 
+    number_test
 
 
 
