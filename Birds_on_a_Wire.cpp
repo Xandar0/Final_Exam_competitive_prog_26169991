@@ -24,10 +24,10 @@ int main(){
     }
 
     sort(birds.begin(),birds.end());
-        long long act_pos = 6;
-        long long bird_add = 0;
-        while(act_pos <= l-6){
-            if(wire[act_pos] == 0){
+    long long act_pos = 6;
+    long long bird_add = 0;
+    while(act_pos <= l-6){
+    if(wire[act_pos] == 0){
                 bird_add++;
                 act_pos+=d;
             }else{
