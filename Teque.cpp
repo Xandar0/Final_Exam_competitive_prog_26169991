@@ -11,7 +11,7 @@ int main(){
     struct element{
         int value;
         struct element* next;
-    }element;
+    };
 
     element* tqueue = nullptr;
     int n;
@@ -22,7 +22,7 @@ int main(){
         int val;
         cin >> input >> val;
         if(input == "push_front"){
-            element* new = malloc(val*sizeof(int));
+            element newelem = malloc(val*sizeof(int));
         }else if(input == "push_back"){
 
         }else if(input == "push_middle"){
