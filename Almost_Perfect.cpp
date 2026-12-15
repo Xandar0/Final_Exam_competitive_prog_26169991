@@ -11,16 +11,16 @@ int main(){
     //vector<int> number_test;
     int n;
     while(cin >> n){
-        int sum = 0;
+        int sum = 1;
 
-
-    if(sum == n){
-        cout << n << " perfect";
-    }else if((sum <= n+2) && (sum>= n-2))  
-        cout << n << "almost perfect";
-    else{
-        cout << n << " not perfect";
-    }
+        for(int i=2)
+        if(sum == n){
+            cout << n << " perfect";
+        }else if((sum <= n+2) && (sum>= n-2))  
+            cout << n << "almost perfect";
+        else{
+            cout << n << " not perfect";
+        }
         //number_test.push_back(n);
     } 
     // int size;
