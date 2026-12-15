@@ -20,11 +20,11 @@ int main(){
     }
 
     int bird_add = 0;
-    for(int i = 6; i < l; l++){
+    for(int i = 6; i < l; i++){
         if(wire[i] == 0){
             bird_add++;
+            i+=d;
         }
-
     }
 
     cout << bird_add << endl;
