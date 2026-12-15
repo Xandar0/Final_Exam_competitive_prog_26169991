@@ -21,14 +21,16 @@ int main(){
 
     int max_bird_add = 0;
 
-    for(int act_pos = 6;; i<)
-    int bird_add = 0;
-    while(act_pos <= l-6){
-        if(wire[act_pos] == 0){
-            bird_add++;
-            act_pos+=d;
-        }else{
-            act_pos+=d;
+    for(int i = 6; i< min; i++){
+        int act_pos = i;
+        int bird_add = 0;
+        while(act_pos <= l-6){
+            if(wire[act_pos] == 0){
+                bird_add++;
+                act_pos+=d;
+            }else{
+                act_pos+=d;
+            }
         }
     }
 
