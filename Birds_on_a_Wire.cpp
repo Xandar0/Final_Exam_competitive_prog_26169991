@@ -16,14 +16,14 @@ int main(){
         return 0;
     }
 
-    vector<long long> bird(n);
+    vector<long long> birds(n);
     for(long long i = 0; i < n;i++){
         long long pos;
         cin >> pos;
-        bird[i] = pos; 
+        birds[i] = pos; 
     }
 
-
+    sort(birds.begin(),birds.end());
         long long act_pos = 6;
         long long bird_add = 0;
         while(act_pos <= l-6){
