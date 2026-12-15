@@ -28,7 +28,15 @@ int main(){
 
     long long left = birds[0]-d;
     if(left>=6){
-        bird_add = (left-6)/d +1;
+        bird_add += (left-6)/d +1;
+    }
+
+    for(long long i=0; i<n-1;i++){
+        long long start = birds[i]+d;
+        long long end = birds[i+1]-d;
+        if(end>=start){
+            bird_add += (end-start)/d+1;
+        }
     }
 
     cout << bird_add << endl;
