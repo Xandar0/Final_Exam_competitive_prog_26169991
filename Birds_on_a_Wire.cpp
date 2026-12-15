@@ -11,7 +11,7 @@ int main(){
     cin >> l >> d >> n;
     long long min = 1000000000000;
     if(n==0){
-        min=7;
+        min=6;
     }
     vector<int> wire(l+1,0);
     for(int i = 0; i < n;i++){
