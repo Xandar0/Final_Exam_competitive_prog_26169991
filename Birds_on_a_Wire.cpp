@@ -15,12 +15,17 @@ int main(){
         int pos;
         cin >> pos;
         for(int j = pos-d; j < pos+d; j++){
-            wire[j] = 1
+            wire[j] = 1;
         }
     }
 
     int bird_add = 0;
-    for()
+    for(int i = 6; i < l; l++){
+        if(wire[i] == 0){
+            bird_add++;
+        }
+
+    }
 
     cout << bird_add << endl;
     return 0;
