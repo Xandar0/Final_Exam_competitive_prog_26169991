@@ -14,17 +14,20 @@ int main(){
         int sum = 1;
 
         for(int i=2; i<n/2;i++){
-            if(){
-                sum+=i*j
-            }
-            
+            if(n/){ 
+                int j = 1;
+                while(i*j<n){
+                    j++;
+                    sum+=i*j;
+                }
+            }         
         }
         if(sum == n){
-            cout << n << " perfect";
+            cout << n << " perfect" << endl;
         }else if((sum <= n+2) && (sum>= n-2))  
-            cout << n << "almost perfect";
+            cout << n << "almost perfect" << endl;
         else{
-            cout << n << " not perfect";
+            cout << n << " not perfect" << endl;
         }
         //number_test.push_back(n);
     } 
