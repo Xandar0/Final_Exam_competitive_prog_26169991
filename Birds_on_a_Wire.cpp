@@ -20,6 +20,7 @@ int main(){
     }
 
     int max_bird_add = 0;
+    int bird_add = 0;
     int act_pos = 6;
     while(act_pos <= l-6){
         if(wire[act_pos] == 0){
