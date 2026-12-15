@@ -14,7 +14,7 @@ int main(){
     for(int i = 0; i < n;i++){
         int pos;
         cin >> pos;
-        for(int j =)
+        for(int j = -d; j < d)
     }
 
     int bird_add = 0;
