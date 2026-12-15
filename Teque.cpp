@@ -51,8 +51,7 @@ int main(){
                 current = current->next;
             }
             before->next = newelem;
-            current->next = newelem;
-            newelem->next = before;
+            newelem->next = current->next;
             nb_element++;
         }else if(input == "get"){
             element * current = tqueue;
