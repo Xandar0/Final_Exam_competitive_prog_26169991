@@ -20,6 +20,9 @@ int main(){
         for(int j = pos-d; j < pos+d; j++){
             wire[j] = 1;
         }
+        if(pos-d < min){
+            min = pos-d;
+        }
     }
 
     int max_bird_add = 0;
@@ -37,6 +40,6 @@ int main(){
         }
     }
 
-    cout << maw_bird_add << endl;
+    cout << max_bird_add << endl;
     return 0;
 }
