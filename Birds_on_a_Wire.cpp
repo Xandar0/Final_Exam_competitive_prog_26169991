@@ -26,8 +26,9 @@ int main(){
             cout << act_pos << endl;
             bird_add++;
             act_pos+=d;
+        }else{
+            act_pos++;
         }
-        act_pos++;
     }
 
     cout << bird_add << endl;
