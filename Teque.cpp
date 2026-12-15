@@ -18,7 +18,6 @@ int main(){
     struct tqueue{
         int front;
         int back;
-        int indx_middle = front+back/2 +1;
     };
 
     int n;
