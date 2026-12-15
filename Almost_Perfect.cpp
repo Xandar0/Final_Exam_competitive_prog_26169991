@@ -16,12 +16,13 @@ int main(){
         for(int i=2; i<=n/2;i++){
             cout << i << " : " << n%i << endl;
             if(n%i == 0){ 
-                int j = 1;
-                while(i*j<n){
-                    j++;
-                    sum+=i*j;
-                    cout << sum << endl;
-                }
+                //int j = 1;
+                //while(i*j<n){
+                //    j++;
+                //    sum+=i*j;
+                //    cout << sum << endl;
+                //}
+                sum+=i;
             }         
         }
         if(sum == n){
