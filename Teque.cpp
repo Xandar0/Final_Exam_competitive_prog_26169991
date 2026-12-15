@@ -26,7 +26,7 @@ int main(){
             newelem->value = val;
             newelem->next = tqueue;
         }else if(input == "push_back"){
-
+            element* newelem = new(element);
         }else if(input == "push_middle"){
 
         }else if(input == "get"){
