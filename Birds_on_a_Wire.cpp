@@ -19,9 +19,7 @@ int main(){
     for(long long i = 0; i < n;i++){
         long long pos;
         cin >> pos;
-        for(long long j = pos-d+1; j < pos+d; j++){
-            wire[j] = 1;
-        }
+        bird[i] = pos; 
     }
 
 
