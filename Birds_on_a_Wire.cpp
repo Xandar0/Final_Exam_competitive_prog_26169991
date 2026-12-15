@@ -16,6 +16,7 @@ int main(){
         cin >> pos;
         bird[pos] = 1;
     }
+    
 
     return 0;
 }
