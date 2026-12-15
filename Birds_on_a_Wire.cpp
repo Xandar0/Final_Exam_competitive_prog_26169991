@@ -17,7 +17,7 @@ int main(){
     for(int i = 0; i < n;i++){
         int pos;
         cin >> pos;
-        for(int j = pos-d; j <= pos+d; j++){
+        for(int j = pos-d+1; j < pos+d; j++){
             wire[j] = 1;
         }
         if(pos < min){
